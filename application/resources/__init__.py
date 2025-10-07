@@ -1,0 +1,9 @@
+from application import api
+
+from application.resources.generation_forecast import ns_generation_forecast
+from application.resources.test_weather_database import ns_test_weather_db
+from application.resources.test_generation_database import ns_test_generation_db
+
+api.add_namespace(ns_generation_forecast)
+api.add_namespace(ns_test_weather_db)
+api.add_namespace(ns_test_generation_db)
